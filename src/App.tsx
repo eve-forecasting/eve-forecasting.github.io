@@ -7,15 +7,6 @@ const numeros = [
   { v: '8', r: 'casas comparadas 1h antes do jogo' },
 ]
 
-const principios = [
-  { n: '01', tag: 'sem vazamento', t: 'Só o passado', d: 'Cada previsão usa apenas dados anteriores ao jogo. Provamos apagando o futuro e conferindo que nada muda.' },
-  { n: '02', tag: 'Log Loss · CLV', t: 'Contra o mercado', d: 'A régua é a Pinnacle 1h antes do jogo. ROI sozinho engana: uma feature inútil pode subir por sorte.' },
-  { n: '03', tag: 'ablação', t: 'Feature só entra se provar', d: 'Blocos que só andam para frente e controle positivo. Não melhorou o modelo com folga, é descartada.' },
-  { n: '04', tag: 'pré-registro', t: 'Critério antes do dado', d: 'A regra de aprovação é escrita no código antes de rodar. Ninguém ajusta o alvo depois de ver o resultado.' },
-  { n: '05', tag: 'teste cego', t: 'O futuro fica fechado', d: 'O ano de prova só abre depois que as regras estão travadas, e cada abertura fica registrada.' },
-  { n: '06', tag: 'IC 95%', t: 'Sem promessa de lucro', d: 'Todo número vem com intervalo de confiança. Backtest é o que aconteceu, não garantia do que vem.' },
-]
-
 const membros = [
   { nome: 'João Claudino', login: 'gottenw', foto: '/equipe/joao.jpg', info: 'Python e R, ideias de front-end e estudante de história' },
   { nome: 'Thiago Peixoto', login: 'ThiagoPeixoto81', foto: '/equipe/thiago.png', info: 'UFAL · Campus Arapiraca' },
@@ -47,7 +38,6 @@ export default function App() {
         <div className="caixa nav-in">
           <a href="#topo" className="marca"><img src="/logo.png" alt="" />Eve Forecasting</a>
           <nav>
-            <a href="#metodo">Método</a>
             <a href="#equipe">Equipe</a>
             <a href={ORG} className="botao pequeno">GitHub</a>
           </nav>
@@ -59,12 +49,12 @@ export default function App() {
           <div className="hero-texto">
             <h1>Probabilidade é ciência.<br /><span>Honestidade é método.</span></h1>
             <p>
-              Modelamos futebol como cientistas: cada previsão usa só o passado, cada feature precisa provar que melhora o
-              mercado, e cada resultado vai a público, inclusive os que não deram certo.
+              Modelamos futebol como cientistas: probabilidades medidas com rigor, comparadas ao mercado e publicadas com
+              honestidade.
             </p>
             <div className="acoes">
-              <a href="#metodo" className="botao">Conheça o método</a>
-              <a href="#equipe" className="botao fantasma">Quem somos</a>
+              <a href="#equipe" className="botao">Quem somos</a>
+              <a href={ORG} className="botao fantasma">Ver no GitHub</a>
             </div>
           </div>
           <Curva />
@@ -78,22 +68,8 @@ export default function App() {
           </div>
         </section>
 
-        <section id="metodo" className="caixa bloco">
-          <div className="kicker">01 · MÉTODO</div>
-          <h2>O método científico aplicado a cada aposta.</h2>
-          <div className="grade">
-            {principios.map((p) => (
-              <article key={p.n} className="cartao">
-                <div className="cartao-topo"><span className="teal mono">{p.n}</span><span className="tag">{p.tag}</span></div>
-                <h3>{p.t}</h3>
-                <p>{p.d}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
         <section id="equipe" className="caixa bloco">
-          <div className="kicker">02 · EQUIPE</div>
+          <div className="kicker">01 · EQUIPE</div>
           <h2>Quem faz a Eve.</h2>
           <div className="grade">
             {membros.map((m) => (
@@ -108,7 +84,7 @@ export default function App() {
         </section>
 
         <section className="caixa bloco">
-          <div className="kicker">03 · CASES</div>
+          <div className="kicker">02 · CASES</div>
           <h2>Cases de sucesso</h2>
           <p className="intro">Em breve. Só entra aqui o que passar no teste ao vivo.</p>
           <div className="grade">
