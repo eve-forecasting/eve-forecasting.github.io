@@ -4,7 +4,6 @@ const numeros = [
   { v: '52 mil+', r: 'jogos analisados, 2023 a 2026' },
   { v: '140+', r: 'features testadas, uma a uma' },
   { v: '26', r: 'rodadas de experimento documentadas' },
-  { v: '8', r: 'casas comparadas 1h antes do jogo' },
 ]
 
 const membros = [
