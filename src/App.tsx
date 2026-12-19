@@ -22,38 +22,21 @@ const membros = [
   { nome: 'Everton Reis', login: 'evertonreis1', foto: '/equipe/everton.png', info: 'Arapiraca, Alagoas' },
 ]
 
-function Painel() {
+function Curva() {
   return (
-    <div className="painel">
-      <div className="painel-topo">
-        <span>DISTRIBUIÇÃO PREVISTA</span>
-        <span className="teal">T − 60 min</span>
-      </div>
-      <svg viewBox="0 0 480 300" role="img" aria-label="Curva de probabilidade do modelo comparada ao preço do mercado">
-        <defs>
-          <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#2DD4BF" stopOpacity="0.42" />
-            <stop offset="1" stopColor="#2DD4BF" stopOpacity="0" />
-          </linearGradient>
-        </defs>
-        <g stroke="rgba(255,255,255,0.06)">
-          <line x1="20" y1="70" x2="460" y2="70" /><line x1="20" y1="140" x2="460" y2="140" />
-          <line x1="20" y1="210" x2="460" y2="210" /><line x1="20" y1="260" x2="460" y2="260" />
-        </g>
-        <path d="M30 260 C130 260 170 50 240 50 C310 50 350 260 450 260 Z" fill="url(#ar)" className="area" />
-        <path d="M30 260 C130 260 170 50 240 50 C310 50 350 260 450 260" className="linha" />
-        <line x1="240" y1="50" x2="240" y2="260" stroke="rgba(255,255,255,0.28)" strokeDasharray="4 6" strokeWidth="1.5" />
-        <line x1="320" y1="140" x2="450" y2="140" stroke="#F5B14C" strokeWidth="2" strokeDasharray="6 5" />
-        <text x="450" y="130" textAnchor="end" className="rot laranja">preço do mercado</text>
-        <circle cx="240" cy="50" r="11" className="ponto" />
-        <text x="252" y="42" className="rot">nosso modelo</text>
-      </svg>
-      <div className="reguas">
-        <div><small>LOG LOSS</small><b>calibração</b></div>
-        <div><small>CLV</small><b>bater o fechamento</b></div>
-        <div><small>IC 95%</small><b>incerteza sempre</b></div>
-      </div>
-    </div>
+    <svg className="curva" viewBox="0 0 400 300" aria-hidden="true">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#2DD4BF" stopOpacity="0.45" />
+          <stop offset="100%" stopColor="#2DD4BF" stopOpacity="0.02" />
+        </linearGradient>
+      </defs>
+      <path className="area" d="M30 250 C110 250 140 50 200 50 C260 50 290 250 370 250 Z" fill="url(#g)" />
+      <path className="linha" d="M30 250 C110 250 140 50 200 50 C260 50 290 250 370 250" />
+      <line x1="200" y1="50" x2="200" y2="250" className="guia" />
+      <circle cx="200" cy="50" r="11" className="ponto" />
+      <text x="214" y="44" className="rot">p = 0,61</text>
+    </svg>
   )
 }
 
@@ -74,7 +57,6 @@ export default function App() {
       <main id="topo">
         <section className="caixa hero">
           <div className="hero-texto">
-            <div className="selo"><i />teste ao vivo congelado · SHA-256</div>
             <h1>Probabilidade é ciência.<br /><span>Honestidade é método.</span></h1>
             <p>
               Modelamos futebol como cientistas: cada previsão usa só o passado, cada feature precisa provar que melhora o
@@ -85,7 +67,7 @@ export default function App() {
               <a href="#equipe" className="botao fantasma">Quem somos</a>
             </div>
           </div>
-          <Painel />
+          <Curva />
         </section>
 
         <section className="caixa">
