@@ -735,12 +735,6 @@
     height: 96px;
     object-fit: cover;
     border-radius: var(--raio-redondo);
-    filter: grayscale(1);
-    transition: filter var(--mov-lento) var(--mov-curva);
-  }
-
-  .membro:hover img {
-    filter: grayscale(0);
   }
 
   .membro-nome {
