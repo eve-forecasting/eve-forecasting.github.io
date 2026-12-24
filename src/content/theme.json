@@ -1,0 +1,41 @@
+{
+  "fontes": {
+    "display": "\"Plus Jakarta Sans Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "texto": "\"DM Sans Variable\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
+  },
+  "cores": {
+    "preto": "#0B0D0E",
+    "branco": "#F4F3EF",
+    "petroleo": "#0F8B83",
+    "grafite": "#1C2526"
+  },
+  "espacos": {
+    "1": "4px",
+    "2": "8px",
+    "3": "16px",
+    "4": "24px",
+    "5": "32px",
+    "6": "48px",
+    "7": "64px",
+    "8": "96px",
+    "9": "128px"
+  },
+  "raios": {
+    "0": "0px",
+    "1": "2px",
+    "2": "4px",
+    "redondo": "999px"
+  },
+  "layout": {
+    "largura": "1240px",
+    "respiro": "clamp(20px, 4vw, 40px)",
+    "cabecalho": "72px",
+    "medida-texto": "68ch"
+  },
+  "movimento": {
+    "rapido": "150ms",
+    "medio": "240ms",
+    "lento": "480ms",
+    "curva": "cubic-bezier(0.2, 0, 0.38, 0.9)"
+  }
+}

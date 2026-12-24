@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "updatedAt": "2026-12-24",
+    "copyrightYear": 2026
+  },
+  "catalog": {
+    "leagues": [
+      "FRA Ligue 2",
+      "ITA Serie A",
+      "ESP LaLiga",
+      "CZE 1. Liga",
+      "KSA Pro League",
+      "TUR Super Lig",
+      "UAE Pro League",
+      "ENG League One",
+      "INT-2 Champions League",
+      "USA MLS",
+      "ITA Serie B",
+      "ROU Liga I",
+      "NOR Eliteserien",
+      "ISR Ligat ha'Al",
+      "TUR 1. Lig",
+      "BRA Serie A",
+      "GER Bundesliga",
+      "RSA Premier Soccer League",
+      "SCO Premiership",
+      "KSA Women's Premier League",
+      "ISL Besta deild",
+      "VEN Primera Division",
+      "ENG League Two",
+      "INT World Cup",
+      "SWE Allsvenskan",
+      "ECU Serie A",
+      "IRL Premier Division",
+      "BEL Challenger Pro League",
+      "IND Indian Super League",
+      "DEN 1. Division",
+      "COL Primera A",
+      "CHN Super League",
+      "POL Ekstraklasa",
+      "KOR K League 2",
+      "JPN J. League",
+      "KOR K League 1",
+      "BEL First Division A",
+      "RUS Premier League",
+      "INT-2 Conference League",
+      "CRO HNL",
+      "SRB Super Liga",
+      "INT-2 Europa League",
+      "KSA First Division",
+      "FIN Veikkausliiga",
+      "FRA Ligue 1",
+      "USA USL League One",
+      "USA MLS Next Pro",
+      "CAN Premier League",
+      "JPN J3 League",
+      "THA Thai League 1",
+      "GER 2. Bundesliga",
+      "ESP LaLiga2",
+      "CHI Liga de Primera",
+      "BRA Serie B",
+      "PER Liga 1",
+      "MEX Liga MX",
+      "QAT Stars League",
+      "GRE Super League 1",
+      "USA USL Championship",
+      "AUT Bundesliga",
+      "ARG Liga Profesional",
+      "LVA Virsliga",
+      "EGY Premier League",
+      "GER 3. Liga",
+      "NED Eerste Divisie",
+      "DEN Superligaen",
+      "ENG Championship",
+      "PAR Division Profesional",
+      "NED Eredivisie",
+      "AUS A-League",
+      "SVK 1. liga",
+      "POR Liga Portugal",
+      "BRA Paulista A1",
+      "ENG Premier League",
+      "SUI Challenge League",
+      "SUI Super League",
+      "BOL Primera Division"
+    ]
+  },
+  "team": [
+    {
+      "id": "joao",
+      "name": "João Claudino",
+      "handle": "gottenw",
+      "photo": "/equipe/joao.jpg",
+      "github": "external:githubGottenw"
+    },
+    {
+      "id": "thiago",
+      "name": "Thiago Peixoto",
+      "handle": "ThiagoPeixoto81",
+      "photo": "/equipe/thiago.jpg",
+      "github": "external:githubThiago"
+    },
+    {
+      "id": "everton",
+      "name": "Everton Reis",
+      "handle": "evertonreis1",
+      "photo": "/equipe/everton.jpg",
+      "github": "external:githubEverton"
+    }
+  ],
+  "results": {
+    "bets": 4999,
+    "profitPct": 462.5,
+    "roiPct": 9.25,
+    "avgOdds": 1.89,
+    "monthly": [
+      {
+        "month": "2026-01",
+        "profitPct": 30.0
+      },
+      {
+        "month": "2026-02",
+        "profitPct": 68.3
+      },
+      {
+        "month": "2026-03",
+        "profitPct": 41.2
+      },
+      {
+        "month": "2026-04",
+        "profitPct": 38.5
+      },
+      {
+        "month": "2026-05",
+        "profitPct": 50.9
+      },
+      {
+        "month": "2026-06",
+        "profitPct": 2.6
+      },
+      {
+        "month": "2026-07",
+        "profitPct": 17.3
+      },
+      {
+        "month": "2026-08",
+        "profitPct": 41.5
+      },
+      {
+        "month": "2026-09",
+        "profitPct": 58.1
+      },
+      {
+        "month": "2026-10",
+        "profitPct": 37.3
+      },
+      {
+        "month": "2026-11",
+        "profitPct": 61.6
+      },
+      {
+        "month": "2026-12",
+        "profitPct": 15.2
+      }
+    ]
+  }
+}

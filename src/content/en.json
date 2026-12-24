@@ -1,0 +1,630 @@
+{
+  "nav": {
+    "skipLink": "Skip to content",
+    "primaryLabel": "Primary navigation",
+    "mobileMenuLabel": "Open menu",
+    "mobileMenuCloseLabel": "Close menu",
+    "mobileNavLabel": "Main menu",
+    "brandHomeLabel": "Eve Forecasting, home page",
+    "links": {
+      "home": "Home",
+      "bookies": "For bookies",
+      "coverage": "Coverage",
+      "cases": "Case",
+      "contact": "Contact",
+      "privacy": "Privacy policy"
+    },
+    "languageLabel": "Language",
+    "languageNames": {
+      "pt": "Português",
+      "en": "English"
+    },
+    "switchTo": {
+      "pt": "View this page in Portuguese",
+      "en": "View this page in English"
+    }
+  },
+  "common": {
+    "externalLabel": "Opens in a new tab",
+    "backHome": "Back to the home page",
+    "feedCta": {
+      "label": "Get in touch",
+      "to": "external:telegram"
+    }
+  },
+  "footer": {
+    "tagline": "On-demand probabilities with AI and Machine Learning for your sports market.",
+    "siteTitle": "Site",
+    "contactTitle": "Contact",
+    "legalTitle": "Legal",
+    "navigationLabel": "Sitemap",
+    "telegramLabel": "Telegram: @eveforecasting",
+    "privacyLabel": "Privacy policy",
+    "privacyTo": "route:privacy",
+    "noCookies": "This site uses no cookies, analytics or trackers.",
+    "copyright": "© {{year}} Eve Forecasting.",
+    "languageLabel": "Language",
+    "ageNotice": "Betting is for people aged 18 or over. Gamble responsibly."
+  },
+  "pages": {
+    "home": {
+      "meta": {
+        "title": "Eve Forecasting | On-demand probabilities powered by AI",
+        "description": "Predictive models with Machine Learning and AI for on-demand probabilities and fair odds. Corners and cards are just a few of our cases."
+      },
+      "hero": {
+        "title": "Turn sports data into probabilities.",
+        "lead": "Machine Learning and AI specialists build on-demand models for your sport or market.",
+        "secondary": {
+          "label": "See coverage",
+          "to": "route:coverage"
+        },
+        "signals": {
+          "ariaLabel": "Probabilities, odds and EV",
+          "labels": {
+            "probability": "Probability",
+            "odd": "Odd",
+            "ev": "EV"
+          },
+          "items": [
+            {
+              "market": "Corners · Total 9.5",
+              "probability": "62%",
+              "odd": "1.85",
+              "ev": "+5.4%"
+            },
+            {
+              "market": "Cards · Total 4.5",
+              "probability": "54%",
+              "odd": "1.92",
+              "ev": "+4.1%"
+            },
+            {
+              "market": "Corners · Total 10.5",
+              "probability": "48%",
+              "odd": "2.10",
+              "ev": "+3.2%"
+            },
+            {
+              "market": "Cards · Total 5.5",
+              "probability": "31%",
+              "odd": "3.25",
+              "ev": "+6.0%"
+            },
+            {
+              "market": "Corners · Total 8.5",
+              "probability": "68%",
+              "odd": "1.48",
+              "ev": "+2.8%"
+            },
+            {
+              "market": "Goals · Total 2.5",
+              "probability": "52%",
+              "odd": "1.91",
+              "ev": "+4.8%"
+            }
+          ]
+        }
+      },
+      "stats": {
+        "ariaLabel": "Featured results",
+        "items": [
+          {
+            "value": "+{{results.profitPct}}%",
+            "label": "profit over bankroll",
+            "detail": "combined result"
+          },
+          {
+            "value": "{{results.bets}}",
+            "label": "bets",
+            "detail": "ROI +{{results.roiPct}}%"
+          },
+          {
+            "value": "On demand",
+            "label": "new markets and sports",
+            "detail": "models with Machine Learning and AI"
+          }
+        ]
+      },
+      "solutions": {
+        "title": "What Eve delivers",
+        "intro": "On-demand predictive models, a probability feed and integration with your workflow.",
+        "items": [
+          {
+            "id": "sob-demanda",
+            "title": "On-demand probabilities",
+            "text": "From brief to model: data, Machine Learning and AI to create probabilities and fair odds for the sport or market your operation needs.",
+            "linkLabel": "Talk about a project",
+            "linkTo": "route:contact"
+          },
+          {
+            "id": "feed",
+            "title": "Probability feed",
+            "text": "Probability, fair odd and EV per event and market, ready to plug into your pricing or market monitoring.",
+            "linkLabel": "See sample output",
+            "linkTo": "route:bookies#feed"
+          },
+          {
+            "id": "cases",
+            "title": "Proven case",
+            "text": "Over 4,999 bets and +462.5% profit over bankroll in the combined result.",
+            "linkLabel": "See the full case",
+            "linkTo": "route:cases"
+          }
+        ]
+      },
+      "how": {
+        "title": "How it works",
+        "intro": "A lean process from understanding the market to delivering probabilities.",
+        "items": [
+          {
+            "title": "Briefing",
+            "text": "We understand the market, the audience and the decisions your operation needs to support."
+          },
+          {
+            "title": "AI-Powered modelling",
+            "text": "We select market data and train predictive models with Machine Learning and AI."
+          },
+          {
+            "title": "Testing with real odds",
+            "text": "We test the model against real market odds before putting probabilities into use."
+          },
+          {
+            "title": "Delivery and integration",
+            "text": "You receive probability, fair odd and EV via API, file or your own system format."
+          }
+        ]
+      },
+      "cases": {
+        "title": "Case",
+        "profitLabel": "profit over bankroll",
+        "profitValue": "+{{results.profitPct}}%",
+        "metrics": [
+          {
+            "label": "Bets",
+            "value": "{{results.bets}}"
+          },
+          {
+            "label": "ROI",
+            "value": "+{{results.roiPct}}%"
+          },
+          {
+            "label": "Average odd",
+            "value": "{{results.avgOdds}}"
+          }
+        ],
+        "linkLabel": "See the full case",
+        "linkTo": "route:cases",
+        "note": "Entries placed between 6 hours and 30 minutes before kickoff."
+      },
+      "followers": {
+        "title": "For match followers",
+        "text": "We analyze probabilities for specific markets and publish part of the results. We do not recommend bookmakers, provide codes or links, or promise results.",
+        "notice": "If you bet, do so only where it is permitted, at 18 or over, and in control. Betting is not an investment.",
+        "linkLabel": "See results",
+        "linkTo": "route:cases"
+      },
+      "team": {
+        "title": "Team",
+        "intro": "Co-founders of Eve Forecasting.",
+        "role": "Co-founder",
+        "githubLabel": "View {{name}} on GitHub",
+        "githubLinkLabel": "GitHub"
+      },
+      "contact": {
+        "title": "Get in touch",
+        "text": "Tell us the market, the sport and the event volume you need. The conversation continues on Telegram.",
+        "button": {
+          "label": "Get in touch",
+          "to": "external:telegram"
+        },
+        "secondaryLabel": "See the contact page",
+        "secondaryTo": "route:contact"
+      }
+    },
+    "bookies": {
+      "meta": {
+        "title": "For bookies | On-demand probabilities and AI-Powered feed",
+        "description": "Probability feed and on-demand models with Machine Learning for corners, cards and new markets. See delivery formats and integration."
+      },
+      "header": {
+        "title": "For bookies",
+        "lead": "AI-Powered probability feed and on-demand models with Machine Learning for corners, cards and new markets."
+      },
+      "offer": {
+        "title": "Solutions for your operation",
+        "feed": {
+          "id": "feed",
+          "title": "Probability feed",
+          "text": "Probability, fair odd and recommended vig for corners, cards and new markets, with a collection timestamp on every record. Ready to feed pricing, risk or market monitoring.",
+          "specsTitle": "Feed specifications",
+          "specs": [
+            {
+              "label": "Delivery format",
+              "value": "REST API, WebSocket or JSON/CSV file"
+            },
+            {
+              "label": "Frequency",
+              "value": "Per event, per round or in agreed windows"
+            },
+            {
+              "label": "Latency",
+              "value": "Tuned to your workflow, with a low-latency option"
+            },
+            {
+              "label": "Integration",
+              "value": "Authenticated endpoint, webhook or on-demand batch"
+            },
+            {
+              "label": "Support",
+              "value": "Technical support during integration and operation"
+            }
+          ]
+        },
+        "custom": {
+          "id": "modelos",
+          "title": "On-demand models",
+          "text": "Need another sport, league or market? We build the model with Machine Learning and AI from brief to integration, in the format your operation uses.",
+          "stepsTitle": "Project stages",
+          "steps": [
+            {
+              "title": "Briefing",
+              "text": "We define the market, available data and the model goal."
+            },
+            {
+              "title": "AI-Powered modelling",
+              "text": "We build and train the predictive model with Machine Learning and AI."
+            },
+            {
+              "title": "Testing with real odds",
+              "text": "We test the model against real market odds before integration."
+            },
+            {
+              "title": "Integration and operation",
+              "text": "We deliver via API, file or custom integration, with technical support."
+            }
+          ]
+        }
+      },
+      "sample": {
+        "title": "Sample output",
+        "intro": "Example of a feed batch. Fair Over and Under odds add up to 100% probability; the recommended vig is what a bookie can apply to build its own odds.",
+        "columns": [
+          "Match",
+          "Market",
+          "Line",
+          "Over prob.",
+          "Under prob.",
+          "Fair odd Over",
+          "Fair odd Under",
+          "Recommended vig"
+        ],
+        "rows": [
+          [
+            "Example A x Example B",
+            "Total corners (FT)",
+            "9.5",
+            "55.56%",
+            "44.44%",
+            "1.80",
+            "2.25",
+            "6%"
+          ],
+          [
+            "Example C x Example D",
+            "Total corners (FT)",
+            "10.5",
+            "44.44%",
+            "55.56%",
+            "2.25",
+            "1.80",
+            "6%"
+          ],
+          [
+            "Example E x Example F",
+            "Total cards (FT)",
+            "4.5",
+            "66.67%",
+            "33.33%",
+            "1.50",
+            "3.00",
+            "7%"
+          ],
+          [
+            "Example G x Example H",
+            "Total cards (FT)",
+            "5.5",
+            "50.00%",
+            "50.00%",
+            "2.00",
+            "2.00",
+            "7%"
+          ],
+          [
+            "Example I x Example J",
+            "Total goals (FT)",
+            "2.5",
+            "33.33%",
+            "66.67%",
+            "3.00",
+            "1.50",
+            "5%"
+          ]
+        ]
+      },
+      "faq": {
+        "title": "Common questions",
+        "items": [
+          {
+            "q": "Do you only model corners and cards?",
+            "a": "No. Those are featured cases. We build on-demand probability models for other sports, leagues and markets."
+          },
+          {
+            "q": "How does the feed work?",
+            "a": "You receive probability, fair odd and recommended vig per event and market, with a collection timestamp, in the format agreed for your operation: API, WebSocket or file."
+          },
+          {
+            "q": "Can it integrate with our systems?",
+            "a": "Yes. Delivery can be via API, file or an integration defined in the project scope."
+          },
+          {
+            "q": "What does Eve need to get started?",
+            "a": "The market or sport you want to cover, expected volume and the decisions the model needs to support."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Talk to Eve",
+        "text": "Tell us the market, the sport and the event volume you need. The conversation continues on Telegram.",
+        "button": {
+          "label": "Get in touch",
+          "to": "external:telegram"
+        },
+        "secondaryLabel": "Talk about an on-demand project",
+        "secondaryTo": "route:contact"
+      }
+    },
+    "coverage": {
+      "meta": {
+        "title": "Coverage and markets | Eve Forecasting",
+        "description": "Featured corners and cards, plus on-demand models for other sports, leagues and markets with Machine Learning and AI."
+      },
+      "header": {
+        "title": "Coverage and markets",
+        "lead": "Corners and cards are a few of the markets we model. Other sports, leagues and markets are built on demand with Machine Learning and AI."
+      },
+      "featured": {
+        "title": "Featured markets",
+        "columns": [
+          "Market",
+          "What we deliver"
+        ],
+        "rows": [
+          {
+            "market": "Corners · Full-time total",
+            "description": "Probability and fair odd for total corners in regulation time."
+          },
+          {
+            "market": "Cards · Asian Over/Under",
+            "description": "Over and Under probability for total-card lines."
+          }
+        ]
+      },
+      "onDemand": {
+        "title": "New markets on demand",
+        "text": "Beyond corners and cards, we build probability models for other sports, leagues and markets. Scope is defined with your team and may include data, model, testing and integration.",
+        "items": [
+          "Sport, league and market defined in scope",
+          "Modelling with Machine Learning and AI",
+          "Delivery via API, file or custom integration"
+        ]
+      },
+      "leagues": {
+        "title": "Leagues and competitions in the featured cases",
+        "intro": "Leagues and competitions used in the corners and cards models.",
+        "countLabel": "{{catalog.leagues.length}} entries",
+        "listLabel": "See the full league and competition list"
+      },
+      "cta": {
+        "title": "Confirm availability",
+        "text": "Talk to Eve to confirm the markets and delivery format your operation needs.",
+        "button": {
+          "label": "Get in touch",
+          "to": "external:telegram"
+        },
+        "secondaryLabel": "Talk on Telegram",
+        "secondaryTo": "route:contact"
+      },
+      "delivery": {
+        "title": "Delivery formats",
+        "items": [
+          {
+            "title": "API",
+            "text": "REST or WebSocket with an authenticated endpoint, on demand."
+          },
+          {
+            "title": "File",
+            "text": "JSON or CSV batches, per event, round or agreed window."
+          },
+          {
+            "title": "Integration",
+            "text": "Webhook or custom integration in your system's format."
+          }
+        ]
+      }
+    },
+    "cases": {
+      "meta": {
+        "title": "Case | Eve Forecasting",
+        "description": "Combined result: profit over bankroll, number of bets, ROI and monthly profit report."
+      },
+      "header": {
+        "title": "Case",
+        "lead": "Combined result across models, focused on profit over bankroll. Entries placed between 6 hours and 30 minutes before kickoff."
+      },
+      "summary": {
+        "profitLabel": "profit over bankroll",
+        "profitValue": "+{{results.profitPct}}%",
+        "metrics": [
+          {
+            "label": "Bets",
+            "value": "{{results.bets}}"
+          },
+          {
+            "label": "ROI",
+            "value": "+{{results.roiPct}}%"
+          },
+          {
+            "label": "Average odd",
+            "value": "{{results.avgOdds}}"
+          }
+        ]
+      },
+      "profit": {
+        "title": "Profit by month",
+        "caption": "Percentage over bankroll in each month.",
+        "ariaLabel": "Cumulative profit over bankroll across months",
+        "tableTitle": "See the monthly profit report",
+        "columns": [
+          "Month",
+          "Profit (% of bankroll)"
+        ],
+        "totalLabel": "Accumulated profit"
+      },
+      "cta": {
+        "title": "Bring the models to your operation",
+        "text": "Get in touch or bring us a sport or market to build an on-demand model.",
+        "button": {
+          "label": "Get in touch",
+          "to": "external:telegram"
+        },
+        "secondaryLabel": "See the contact page",
+        "secondaryTo": "route:contact"
+      }
+    },
+    "contact": {
+      "meta": {
+        "title": "Contact | Eve Forecasting",
+        "description": "Talk to Eve Forecasting on Telegram to hire on-demand probabilities or ask questions about models."
+      },
+      "header": {
+        "title": "Contact",
+        "lead": "Eve Forecasting's contact channel is Telegram. That is where we answer business enquiries, technical questions and on-demand project proposals."
+      },
+      "telegram": {
+        "title": "Telegram",
+        "handle": "@eveforecasting",
+        "text": "Open the conversation and send the context in one message so we can reply faster.",
+        "button": {
+          "label": "Talk on Telegram",
+          "to": "external:telegram"
+        },
+        "externalNote": "Telegram is a third-party service subject to its own policies."
+      },
+      "checklist": {
+        "title": "What helps us reply faster",
+        "items": [
+          "For bookies: markets of interest, expected event volume and preferred integration format.",
+          "For on-demand projects: the sport or market, the decision the model must support and the timeline."
+        ]
+      },
+      "privacy": {
+        "text": "How the site handles data:",
+        "label": "Privacy policy",
+        "to": "route:privacy"
+      }
+    },
+    "privacy": {
+      "meta": {
+        "title": "Privacy policy | Eve Forecasting",
+        "description": "How Eve Forecasting handles data on this site: no first-party cookies, no analytics and contact through Telegram."
+      },
+      "header": {
+        "title": "Privacy policy",
+        "lead": "This policy explains what data the Eve Forecasting site handles and how to contact us about it.",
+        "updated": "Updated on {{date:meta.updatedAt}}"
+      },
+      "sections": [
+        {
+          "title": "Who is responsible",
+          "paragraphs": [
+            "Eve Forecasting is responsible for this site's content. Privacy requests can be sent through Telegram at @eveforecasting."
+          ]
+        },
+        {
+          "title": "Data collected by the site",
+          "paragraphs": [
+            "The site is static and has no forms, first-party cookies, analytics, pixels or trackers. We do not automatically collect your name, email, phone number or location."
+          ]
+        },
+        {
+          "title": "Contact through Telegram",
+          "paragraphs": [
+            "Contact buttons open Telegram, a third-party service. When you start a conversation, the data you send, such as your username and messages, stays on Telegram and is used only to answer your request and conduct the commercial or technical conversation. The legal basis is your consent or our legitimate interest in replying."
+          ]
+        },
+        {
+          "title": "Sharing and retention",
+          "paragraphs": [
+            "We do not sell data. Information exchanged on Telegram may be stored with the Eve team for as long as needed to handle the request and meet legal obligations."
+          ]
+        },
+        {
+          "title": "Your rights",
+          "paragraphs": [
+            "You can request confirmation of processing, access, correction, anonymisation, portability, deletion or withdrawal of consent under the LGPD. Send the request on Telegram and we will reply within the legal deadline."
+          ]
+        },
+        {
+          "title": "Third parties and transfers",
+          "paragraphs": [
+            "Telegram may store data outside Brazil. By using the service, you are subject to its privacy policy and terms."
+          ]
+        },
+        {
+          "title": "Changes",
+          "paragraphs": [
+            "If this policy changes, the update date on this page will be revised."
+          ]
+        }
+      ],
+      "backLabel": "Back to the home page",
+      "backTo": "route:home"
+    },
+    "notFound": {
+      "meta": {
+        "title": "Page not found | Eve Forecasting",
+        "description": "The page you requested does not exist. Follow the links to return home, see coverage or contact Eve."
+      },
+      "title": "Page not found",
+      "lead": "This address does not match any page on the site. Choose one of the paths below.",
+      "links": [
+        {
+          "label": "Home",
+          "to": "route:home"
+        },
+        {
+          "label": "For bookies",
+          "to": "route:bookies"
+        },
+        {
+          "label": "Coverage",
+          "to": "route:coverage"
+        },
+        {
+          "label": "Cases",
+          "to": "route:cases"
+        },
+        {
+          "label": "Contact",
+          "to": "route:contact"
+        },
+        {
+          "label": "Página inicial em português",
+          "to": "route:home",
+          "lang": "pt"
+        }
+      ]
+    }
+  }
+}

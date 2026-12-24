@@ -1,0 +1,630 @@
+{
+  "nav": {
+    "skipLink": "Pular para o conteúdo",
+    "primaryLabel": "Navegação principal",
+    "mobileMenuLabel": "Abrir menu",
+    "mobileMenuCloseLabel": "Fechar menu",
+    "mobileNavLabel": "Menu principal",
+    "brandHomeLabel": "Eve Forecasting, página inicial",
+    "links": {
+      "home": "Início",
+      "bookies": "Para bookies",
+      "coverage": "Cobertura",
+      "cases": "Case",
+      "contact": "Contato",
+      "privacy": "Política de privacidade"
+    },
+    "languageLabel": "Idioma",
+    "languageNames": {
+      "pt": "Português",
+      "en": "English"
+    },
+    "switchTo": {
+      "pt": "Ver esta página em português",
+      "en": "Ver esta página em inglês"
+    }
+  },
+  "common": {
+    "externalLabel": "Abre em nova aba",
+    "backHome": "Voltar para a página inicial",
+    "feedCta": {
+      "label": "Entre em contato",
+      "to": "external:telegram"
+    }
+  },
+  "footer": {
+    "tagline": "Probabilidades sob demanda com AI e Machine Learning para o seu mercado esportivo.",
+    "siteTitle": "Site",
+    "contactTitle": "Contato",
+    "legalTitle": "Legal",
+    "navigationLabel": "Mapa do site",
+    "telegramLabel": "Telegram: @eveforecasting",
+    "privacyLabel": "Política de privacidade",
+    "privacyTo": "route:privacy",
+    "noCookies": "Este site não usa cookies, analytics ou rastreadores.",
+    "copyright": "© {{year}} Eve Forecasting.",
+    "languageLabel": "Idioma",
+    "ageNotice": "Apostas para maiores de 18 anos. Jogue com responsabilidade."
+  },
+  "pages": {
+    "home": {
+      "meta": {
+        "title": "Eve Forecasting | Probabilidades sob demanda com AI",
+        "description": "Modelos preditivos com Machine Learning e AI para probabilidades e odds justas sob demanda. Escanteios e cartões são alguns dos nossos cases."
+      },
+      "hero": {
+        "title": "Transforme dados esportivos em probabilidades.",
+        "lead": "Especialistas em Machine Learning e AI criam modelos sob demanda para o esporte ou mercado da sua operação.",
+        "secondary": {
+          "label": "Ver cobertura",
+          "to": "route:coverage"
+        },
+        "signals": {
+          "ariaLabel": "Probabilidades, odds e EV",
+          "labels": {
+            "probability": "Probabilidade",
+            "odd": "Odd",
+            "ev": "EV"
+          },
+          "items": [
+            {
+              "market": "Escanteios · Total 9,5",
+              "probability": "62%",
+              "odd": "1.85",
+              "ev": "+5,4%"
+            },
+            {
+              "market": "Cartões · Total 4,5",
+              "probability": "54%",
+              "odd": "1.92",
+              "ev": "+4,1%"
+            },
+            {
+              "market": "Escanteios · Total 10,5",
+              "probability": "48%",
+              "odd": "2.10",
+              "ev": "+3,2%"
+            },
+            {
+              "market": "Cartões · Total 5,5",
+              "probability": "31%",
+              "odd": "3.25",
+              "ev": "+6,0%"
+            },
+            {
+              "market": "Escanteios · Total 8,5",
+              "probability": "68%",
+              "odd": "1.48",
+              "ev": "+2,8%"
+            },
+            {
+              "market": "Gols · Total 2,5",
+              "probability": "52%",
+              "odd": "1.91",
+              "ev": "+4,8%"
+            }
+          ]
+        }
+      },
+      "stats": {
+        "ariaLabel": "Resultados em destaque",
+        "items": [
+          {
+            "value": "+{{results.profitPct}}%",
+            "label": "lucro sobre a banca",
+            "detail": "resultado consolidado"
+          },
+          {
+            "value": "{{results.bets}}",
+            "label": "apostas",
+            "detail": "ROI +{{results.roiPct}}%"
+          },
+          {
+            "value": "Sob demanda",
+            "label": "novos mercados e esportes",
+            "detail": "modelos com Machine Learning e AI"
+          }
+        ]
+      },
+      "solutions": {
+        "title": "O que a Eve entrega",
+        "intro": "Modelos preditivos sob demanda, feed de probabilidades e integração com o seu fluxo.",
+        "items": [
+          {
+            "id": "sob-demanda",
+            "title": "Probabilidades sob demanda",
+            "text": "Do briefing ao modelo: dados, Machine Learning e AI para criar probabilidades e odds justas para o esporte ou mercado que a sua operação precisa.",
+            "linkLabel": "Falar sobre um projeto",
+            "linkTo": "route:contact"
+          },
+          {
+            "id": "feed",
+            "title": "Feed de probabilidades",
+            "text": "Probabilidade, odd justa e EV por evento e mercado, prontos para integrar ao seu pricing ou acompanhamento de mercado.",
+            "linkLabel": "Ver exemplo de saída",
+            "linkTo": "route:bookies#feed"
+          },
+          {
+            "id": "cases",
+            "title": "Case comprovado",
+            "text": "Mais de 4.999 apostas e +462,5% de lucro sobre a banca no consolidado.",
+            "linkLabel": "Ver case completo",
+            "linkTo": "route:cases"
+          }
+        ]
+      },
+      "how": {
+        "title": "Como funciona",
+        "intro": "Um processo enxuto, do entendimento do mercado à entrega das probabilidades.",
+        "items": [
+          {
+            "title": "Briefing",
+            "text": "Entendemos o mercado, o público e as decisões que a sua operação precisa apoiar."
+          },
+          {
+            "title": "Modelagem AI-Powered",
+            "text": "Selecionamos dados de mercado e treinamos modelos preditivos com Machine Learning e AI."
+          },
+          {
+            "title": "Teste com odds reais",
+            "text": "Testamos o modelo com odds reais de mercado antes de colocar as probabilidades em uso."
+          },
+          {
+            "title": "Entrega e integração",
+            "text": "Você recebe probabilidade, odd justa e EV via API, arquivo ou no formato do seu sistema."
+          }
+        ]
+      },
+      "cases": {
+        "title": "Case",
+        "profitLabel": "lucro sobre a banca",
+        "profitValue": "+{{results.profitPct}}%",
+        "metrics": [
+          {
+            "label": "Apostas",
+            "value": "{{results.bets}}"
+          },
+          {
+            "label": "ROI",
+            "value": "+{{results.roiPct}}%"
+          },
+          {
+            "label": "Odd média",
+            "value": "{{results.avgOdds}}"
+          }
+        ],
+        "linkLabel": "Ver case completo",
+        "linkTo": "route:cases",
+        "note": "Entradas feitas entre 6 horas e 30 minutos antes do início de cada jogo."
+      },
+      "followers": {
+        "title": "Para quem acompanha futebol",
+        "text": "Analisamos probabilidades de mercados específicos e publicamos parte dos resultados. Não indicamos casas de apostas, não fornecemos códigos ou links e não prometemos resultado.",
+        "notice": "Se você aposta, faça isso apenas onde for permitido, com 18 anos ou mais, e com controle. Aposta não é investimento.",
+        "linkLabel": "Ver resultados",
+        "linkTo": "route:cases"
+      },
+      "team": {
+        "title": "Equipe",
+        "intro": "Cofundadores da Eve Forecasting.",
+        "role": "Cofundador",
+        "githubLabel": "Ver perfil de {{name}} no GitHub",
+        "githubLinkLabel": "GitHub"
+      },
+      "contact": {
+        "title": "Entre em contato",
+        "text": "Conte o mercado, o esporte e o volume de eventos que você precisa. A conversa segue pelo Telegram.",
+        "button": {
+          "label": "Entre em contato",
+          "to": "external:telegram"
+        },
+        "secondaryLabel": "Ver página de contato",
+        "secondaryTo": "route:contact"
+      }
+    },
+    "bookies": {
+      "meta": {
+        "title": "Para bookies | Probabilidades sob demanda e feed AI-Powered",
+        "description": "Feed de probabilidades e modelos sob demanda com Machine Learning para escanteios, cartões e novos mercados. Veja formatos de entrega e integração."
+      },
+      "header": {
+        "title": "Para bookies",
+        "lead": "Feed de probabilidades AI-Powered e modelos sob demanda com Machine Learning para escanteios, cartões e novos mercados."
+      },
+      "offer": {
+        "title": "Soluções para a sua operação",
+        "feed": {
+          "id": "feed",
+          "title": "Feed de probabilidades",
+          "text": "Probabilidade, odd justa e vig recomendado para escanteios, cartões e novos mercados, com horário de coleta em cada registro. Pronto para alimentar pricing, risco ou acompanhamento de mercado.",
+          "specsTitle": "Especificações do feed",
+          "specs": [
+            {
+              "label": "Formato de entrega",
+              "value": "API REST, WebSocket ou arquivo JSON/CSV"
+            },
+            {
+              "label": "Frequência",
+              "value": "Por evento, por rodada ou em janelas combinadas"
+            },
+            {
+              "label": "Latência",
+              "value": "Ajustada ao seu fluxo, com opção de baixa latência"
+            },
+            {
+              "label": "Integração",
+              "value": "Endpoint autenticado, webhook ou lote sob demanda"
+            },
+            {
+              "label": "Suporte",
+              "value": "Acompanhamento técnico na integração e na operação"
+            }
+          ]
+        },
+        "custom": {
+          "id": "modelos",
+          "title": "Modelos sob demanda",
+          "text": "Precisa de outro esporte, liga ou mercado? Desenvolvemos o modelo com Machine Learning e AI do briefing à integração, no formato que a sua operação usa.",
+          "stepsTitle": "Etapas do projeto",
+          "steps": [
+            {
+              "title": "Briefing",
+              "text": "Definimos o mercado, os dados disponíveis e o objetivo do modelo."
+            },
+            {
+              "title": "Modelagem AI-Powered",
+              "text": "Construímos e treinamos o modelo preditivo com Machine Learning e AI."
+            },
+            {
+              "title": "Teste com odds reais",
+              "text": "Testamos o modelo com odds reais de mercado antes de integrar."
+            },
+            {
+              "title": "Integração e operação",
+              "text": "Entregamos via API, arquivo ou integração própria, com acompanhamento técnico."
+            }
+          ]
+        }
+      },
+      "sample": {
+        "title": "Amostra de saída",
+        "intro": "Exemplo de um lote do feed. As odds justas de Over e Under somam 100% de probabilidade; o vig recomendado é o que a bookie pode aplicar para formar as próprias odds.",
+        "columns": [
+          "Evento",
+          "Mercado",
+          "Linha",
+          "Prob. Over",
+          "Prob. Under",
+          "Odd justa Over",
+          "Odd justa Under",
+          "Vig recomendado"
+        ],
+        "rows": [
+          [
+            "Exemplo A x Exemplo B",
+            "Escanteios totais (FT)",
+            "9,5",
+            "55,56%",
+            "44,44%",
+            "1,80",
+            "2,25",
+            "6%"
+          ],
+          [
+            "Exemplo C x Exemplo D",
+            "Escanteios totais (FT)",
+            "10,5",
+            "44,44%",
+            "55,56%",
+            "2,25",
+            "1,80",
+            "6%"
+          ],
+          [
+            "Exemplo E x Exemplo F",
+            "Cartões totais (FT)",
+            "4,5",
+            "66,67%",
+            "33,33%",
+            "1,50",
+            "3,00",
+            "7%"
+          ],
+          [
+            "Exemplo G x Exemplo H",
+            "Cartões totais (FT)",
+            "5,5",
+            "50,00%",
+            "50,00%",
+            "2,00",
+            "2,00",
+            "7%"
+          ],
+          [
+            "Exemplo I x Exemplo J",
+            "Gols totais (FT)",
+            "2,5",
+            "33,33%",
+            "66,67%",
+            "3,00",
+            "1,50",
+            "5%"
+          ]
+        ]
+      },
+      "faq": {
+        "title": "Perguntas frequentes",
+        "items": [
+          {
+            "q": "Vocês só fazem escanteios e cartões?",
+            "a": "Não. Esses são cases em destaque. Desenvolvemos modelos de probabilidade sob demanda para outros esportes, ligas e mercados."
+          },
+          {
+            "q": "Como funciona o feed?",
+            "a": "Você recebe probabilidade, odd justa e vig recomendado por evento e mercado, com horário de coleta, no formato combinado para a sua operação: API, WebSocket ou arquivo."
+          },
+          {
+            "q": "Dá para integrar com o nosso sistema?",
+            "a": "Sim. A entrega pode ser via API, arquivo ou integração definida no escopo do projeto."
+          },
+          {
+            "q": "O que a Eve precisa para começar?",
+            "a": "O mercado ou esporte que você quer cobrir, o volume esperado e as decisões que o modelo precisa apoiar."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Fale com a Eve",
+        "text": "Conte o mercado, o esporte e o volume de eventos que você precisa. A conversa segue pelo Telegram.",
+        "button": {
+          "label": "Entre em contato",
+          "to": "external:telegram"
+        },
+        "secondaryLabel": "Falar sobre um projeto sob demanda",
+        "secondaryTo": "route:contact"
+      }
+    },
+    "coverage": {
+      "meta": {
+        "title": "Cobertura e mercados | Eve Forecasting",
+        "description": "Escanteios e cartões em destaque, além de modelos sob demanda para outros esportes, ligas e mercados com Machine Learning e AI."
+      },
+      "header": {
+        "title": "Cobertura e mercados",
+        "lead": "Escanteios e cartões são alguns dos mercados que modelamos. Outros esportes, ligas e mercados são desenvolvidos sob demanda com Machine Learning e AI."
+      },
+      "featured": {
+        "title": "Mercados em destaque",
+        "columns": [
+          "Mercado",
+          "O que entregamos"
+        ],
+        "rows": [
+          {
+            "market": "Escanteios · Total FT",
+            "description": "Probabilidade e odd justa para o total de escanteios no tempo regulamentar."
+          },
+          {
+            "market": "Cartões · Over/Under asiático",
+            "description": "Probabilidade de Over e Under nas linhas de total de cartões."
+          }
+        ]
+      },
+      "onDemand": {
+        "title": "Novos mercados sob demanda",
+        "text": "Além de escanteios e cartões, desenvolvemos modelos de probabilidade para outros esportes, ligas e mercados. O escopo é definido com a sua equipe e pode incluir dados, modelo, validação e integração.",
+        "items": [
+          "Esporte, liga e mercado definidos no escopo",
+          "Modelagem com Machine Learning e AI",
+          "Entrega via API, arquivo ou integração própria"
+        ]
+      },
+      "leagues": {
+        "title": "Ligas e competições nos cases em destaque",
+        "intro": "Ligas e competições usadas nos modelos de escanteios e cartões.",
+        "countLabel": "{{catalog.leagues.length}} entradas",
+        "listLabel": "Ver lista completa de ligas e competições"
+      },
+      "cta": {
+        "title": "Confirmar disponibilidade",
+        "text": "Fale com a Eve para confirmar os mercados e o formato de entrega que a sua operação precisa.",
+        "button": {
+          "label": "Entre em contato",
+          "to": "external:telegram"
+        },
+        "secondaryLabel": "Falar pelo Telegram",
+        "secondaryTo": "route:contact"
+      },
+      "delivery": {
+        "title": "Formatos de entrega",
+        "items": [
+          {
+            "title": "API",
+            "text": "REST ou WebSocket com endpoint autenticado, sob demanda."
+          },
+          {
+            "title": "Arquivo",
+            "text": "Lotes em JSON ou CSV, por evento, rodada ou janela combinada."
+          },
+          {
+            "title": "Integração",
+            "text": "Webhook ou integração própria no formato do seu sistema."
+          }
+        ]
+      }
+    },
+    "cases": {
+      "meta": {
+        "title": "Case | Eve Forecasting",
+        "description": "Resultado consolidado: lucro sobre a banca, número de apostas, ROI e relatório mensal de lucro."
+      },
+      "header": {
+        "title": "Case",
+        "lead": "Resultado consolidado dos modelos, com foco no lucro sobre a banca. Entradas feitas entre 6 horas e 30 minutos antes do início de cada jogo."
+      },
+      "summary": {
+        "profitLabel": "lucro sobre a banca",
+        "profitValue": "+{{results.profitPct}}%",
+        "metrics": [
+          {
+            "label": "Apostas",
+            "value": "{{results.bets}}"
+          },
+          {
+            "label": "ROI",
+            "value": "+{{results.roiPct}}%"
+          },
+          {
+            "label": "Odd média",
+            "value": "{{results.avgOdds}}"
+          }
+        ]
+      },
+      "profit": {
+        "title": "Lucro por mês",
+        "caption": "Percentual sobre a banca em cada mês.",
+        "ariaLabel": "Gráfico de lucro acumulado sobre a banca ao longo dos meses",
+        "tableTitle": "Ver relatório mensal de lucro",
+        "columns": [
+          "Mês",
+          "Lucro (% da banca)"
+        ],
+        "totalLabel": "Lucro acumulado"
+      },
+      "cta": {
+        "title": "Levar os modelos para a sua operação",
+        "text": "Fale com a Eve ou traga um esporte ou mercado para desenvolvermos um modelo sob demanda.",
+        "button": {
+          "label": "Entre em contato",
+          "to": "external:telegram"
+        },
+        "secondaryLabel": "Ver página de contato",
+        "secondaryTo": "route:contact"
+      }
+    },
+    "contact": {
+      "meta": {
+        "title": "Contato | Eve Forecasting",
+        "description": "Fale com a Eve Forecasting pelo Telegram para contratar probabilidades sob demanda ou tirar dúvidas sobre modelos."
+      },
+      "header": {
+        "title": "Contato",
+        "lead": "O canal de contato da Eve Forecasting é o Telegram. É por lá que respondemos contatos comerciais, dúvidas técnicas e propostas de projeto sob demanda."
+      },
+      "telegram": {
+        "title": "Telegram",
+        "handle": "@eveforecasting",
+        "text": "Abra a conversa e envie o contexto de uma vez para agilizar o retorno.",
+        "button": {
+          "label": "Falar pelo Telegram",
+          "to": "external:telegram"
+        },
+        "externalNote": "O Telegram é um serviço de terceiros, sujeito às políticas dele."
+      },
+      "checklist": {
+        "title": "O que ajuda a responder mais rápido",
+        "items": [
+          "Para bookies: mercados de interesse, volume estimado de eventos e formato de integração desejado.",
+          "Para projetos sob demanda: o esporte ou mercado, a decisão que o modelo precisa apoiar e o prazo."
+        ]
+      },
+      "privacy": {
+        "text": "Como o site trata dados:",
+        "label": "Política de privacidade",
+        "to": "route:privacy"
+      }
+    },
+    "privacy": {
+      "meta": {
+        "title": "Política de privacidade | Eve Forecasting",
+        "description": "Como a Eve Forecasting trata dados no site: sem cookies próprios, sem analytics e contato por Telegram."
+      },
+      "header": {
+        "title": "Política de privacidade",
+        "lead": "Esta política explica quais dados o site da Eve Forecasting trata e como falar conosco sobre eles.",
+        "updated": "Atualizado em {{date:meta.updatedAt}}"
+      },
+      "sections": [
+        {
+          "title": "Quem é responsável",
+          "paragraphs": [
+            "A Eve Forecasting é a responsável pelo conteúdo deste site. O contato sobre privacidade pode ser feito pelo Telegram @eveforecasting."
+          ]
+        },
+        {
+          "title": "Dados coletados pelo site",
+          "paragraphs": [
+            "O site é estático e não possui formulários, cookies próprios, analytics, pixels ou rastreadores. Não coletamos nome, e-mail, telefone ou localização automaticamente."
+          ]
+        },
+        {
+          "title": "Contato pelo Telegram",
+          "paragraphs": [
+            "Os botões de contato levam ao Telegram, serviço de terceiros. Ao iniciar uma conversa, os dados que você enviar, como nome de usuário e mensagens, ficam no Telegram e são usados apenas para responder ao seu pedido e conduzir a conversa comercial ou técnica. A base legal é o seu consentimento ou o legítimo interesse em responder."
+          ]
+        },
+        {
+          "title": "Compartilhamento e retenção",
+          "paragraphs": [
+            "Não vendemos dados. Informações trocadas no Telegram podem ser armazenadas com a equipe da Eve pelo tempo necessário ao atendimento e ao cumprimento de obrigações legais."
+          ]
+        },
+        {
+          "title": "Seus direitos",
+          "paragraphs": [
+            "Você pode pedir confirmação de tratamento, acesso, correção, anonimização, portabilidade, eliminação ou revogação do consentimento, conforme a LGPD. Faça o pedido pelo Telegram e respondemos no prazo legal."
+          ]
+        },
+        {
+          "title": "Terceiros e transferência",
+          "paragraphs": [
+            "O Telegram pode armazenar dados fora do Brasil. Ao usar o serviço, você está sujeito às políticas de privacidade e aos termos dele."
+          ]
+        },
+        {
+          "title": "Alterações",
+          "paragraphs": [
+            "Se esta política mudar, a data de atualização nesta página será revista."
+          ]
+        }
+      ],
+      "backLabel": "Voltar para a página inicial",
+      "backTo": "route:home"
+    },
+    "notFound": {
+      "meta": {
+        "title": "Página não encontrada | Eve Forecasting",
+        "description": "A página procurada não existe. Use os links para voltar à página inicial, ver a cobertura ou falar com a Eve."
+      },
+      "title": "Página não encontrada",
+      "lead": "O endereço não corresponde a nenhuma página do site. Escolha um dos caminhos abaixo.",
+      "links": [
+        {
+          "label": "Página inicial",
+          "to": "route:home"
+        },
+        {
+          "label": "Para bookies",
+          "to": "route:bookies"
+        },
+        {
+          "label": "Cobertura",
+          "to": "route:coverage"
+        },
+        {
+          "label": "Cases",
+          "to": "route:cases"
+        },
+        {
+          "label": "Contato",
+          "to": "route:contact"
+        },
+        {
+          "label": "Home in English",
+          "to": "route:home",
+          "lang": "en"
+        }
+      ]
+    }
+  }
+}

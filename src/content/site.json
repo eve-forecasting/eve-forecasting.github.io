@@ -1,0 +1,99 @@
+{
+  "brandName": "Eve Forecasting",
+  "baseUrl": "https://eve-forecasting.github.io",
+  "defaultLang": "pt",
+  "languages": [
+    {
+      "code": "pt",
+      "htmlLang": "pt-BR",
+      "ogLocale": "pt_BR",
+      "label": "PT",
+      "prefix": ""
+    },
+    {
+      "code": "en",
+      "htmlLang": "en",
+      "ogLocale": "en_US",
+      "label": "EN",
+      "prefix": "/en"
+    }
+  ],
+  "routes": {
+    "home": {
+      "path": {
+        "pt": "/",
+        "en": "/en/"
+      },
+      "inSitemap": true,
+      "navOrder": 0
+    },
+    "bookies": {
+      "path": {
+        "pt": "/para-bookies/",
+        "en": "/en/bookies/"
+      },
+      "inSitemap": true,
+      "navOrder": 1
+    },
+    "coverage": {
+      "path": {
+        "pt": "/cobertura/",
+        "en": "/en/coverage/"
+      },
+      "inSitemap": true,
+      "navOrder": 2
+    },
+    "cases": {
+      "path": {
+        "pt": "/case/",
+        "en": "/en/case/"
+      },
+      "inSitemap": true,
+      "navOrder": 3
+    },
+    "contact": {
+      "path": {
+        "pt": "/contato/",
+        "en": "/en/contact/"
+      },
+      "inSitemap": true,
+      "navOrder": 4
+    },
+    "privacy": {
+      "path": {
+        "pt": "/privacidade/",
+        "en": "/en/privacy/"
+      },
+      "inSitemap": true,
+      "navOrder": 0
+    }
+  },
+  "navOrder": [
+    "bookies",
+    "coverage",
+    "cases",
+    "contact"
+  ],
+  "footerRoutes": [
+    "home",
+    "bookies",
+    "coverage",
+    "cases",
+    "contact"
+  ],
+  "external": {
+    "telegram": "https://t.me/eveforecasting",
+    "githubOrg": "https://github.com/eve-forecasting",
+    "githubGottenw": "https://github.com/gottenw",
+    "githubThiago": "https://github.com/ThiagoPeixoto81",
+    "githubEverton": "https://github.com/evertonreis1"
+  },
+  "assets": {
+    "favicon": "/favicon.svg",
+    "appleTouchIcon": "/apple-touch-icon.png",
+    "ogImage": "/og.png",
+    "ogImageWidth": 1200,
+    "ogImageHeight": 630,
+    "css": "/assets/site.css"
+  }
+}
