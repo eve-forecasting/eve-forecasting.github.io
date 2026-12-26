@@ -41,7 +41,7 @@ Modelos de texto aceitam tokens: `{{studies.corners.roiPct}}` formata o número 
 
 - Contato apenas pelo Telegram (`t.me/eveforecasting`): sem formulário, e-mail, telefone ou endereço, por decisão do briefing.
 - A política de privacidade cobre o site estático e o contato via Telegram; recomenda-se revisão jurídica, inclusive para o canal do encarregado de dados.
-- Os números do Case consolidam os relatórios públicos dos modelos, com odds reais de mercado registradas no período. Não são resultados ao vivo nem promessa de lucro; recomenda-se parecer jurídico antes de publicar chamadas para o público brasileiro, considerando a MP 1.394/2026.
+- Os números do Case consolidam os três modelos (escanteios, total de cartões e handicap asiático de cartões), com odds reais de mercado registradas no período. Não são resultados ao vivo nem promessa de lucro; recomenda-se parecer jurídico antes de publicar chamadas para o público brasileiro, considerando a MP 1.394/2026.
 - O preloader tem atraso forçado de 2,35s em CSS, com fade do overlay e entrada do site; em `prefers-reduced-motion` o shimmer é desligado e o fade é mantido.
 - A limpeza dos dados removeu todos os placeholders `[PREENCHER]` do conteúdo: formatos de entrega são apresentados como possibilidades (API, WebSocket, arquivo, webhook).
 

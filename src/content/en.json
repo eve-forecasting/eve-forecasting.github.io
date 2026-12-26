@@ -102,6 +102,12 @@
               "probability": "52%",
               "odd": "1.91",
               "ev": "+4.8%"
+            },
+            {
+              "market": "Cards · Handicap 0.0",
+              "probability": "58%",
+              "odd": "1.72",
+              "ev": "+4.6%"
             }
           ]
         }
@@ -147,7 +153,7 @@
           {
             "id": "cases",
             "title": "Proven case",
-            "text": "Over 4,999 bets and +462.5% profit over bankroll in the combined result.",
+            "text": "Over 6,614 bets and +637.5% profit over bankroll in the combined result.",
             "linkLabel": "See the full case",
             "linkTo": "route:cases"
           }
@@ -407,6 +413,10 @@
           {
             "market": "Cards · Asian Over/Under",
             "description": "Over and Under probability for total-card lines."
+          },
+          {
+            "market": "Cards · Asian handicap",
+            "description": "Probability and fair odds for the Asian cards handicap, based on the card difference between home and away teams."
           }
         ]
       },

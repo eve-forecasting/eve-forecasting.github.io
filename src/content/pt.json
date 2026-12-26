@@ -102,6 +102,12 @@
               "probability": "52%",
               "odd": "1.91",
               "ev": "+4,8%"
+            },
+            {
+              "market": "Cartões · Handicap 0,0",
+              "probability": "58%",
+              "odd": "1.72",
+              "ev": "+4,6%"
             }
           ]
         }
@@ -147,7 +153,7 @@
           {
             "id": "cases",
             "title": "Case comprovado",
-            "text": "Mais de 4.999 apostas e +462,5% de lucro sobre a banca no consolidado.",
+            "text": "Mais de 6.614 apostas e +637,5% de lucro sobre a banca no consolidado.",
             "linkLabel": "Ver case completo",
             "linkTo": "route:cases"
           }
@@ -407,6 +413,10 @@
           {
             "market": "Cartões · Over/Under asiático",
             "description": "Probabilidade de Over e Under nas linhas de total de cartões."
+          },
+          {
+            "market": "Cartões · Handicap asiático",
+            "description": "Probabilidade e odds justas para o handicap asiático de cartões, com base na diferença de cartões entre mandante e visitante."
           }
         ]
       },

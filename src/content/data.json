@@ -108,58 +108,58 @@
     }
   ],
   "results": {
-    "bets": 4999,
-    "profitPct": 462.5,
-    "roiPct": 9.25,
+    "bets": 6614,
+    "profitPct": 637.5,
+    "roiPct": 8.95,
     "avgOdds": 1.89,
     "monthly": [
       {
         "month": "2026-01",
-        "profitPct": 30.0
+        "profitPct": 56.4
       },
       {
         "month": "2026-02",
-        "profitPct": 68.3
+        "profitPct": 91.8
       },
       {
         "month": "2026-03",
-        "profitPct": 41.2
+        "profitPct": 44.0
       },
       {
         "month": "2026-04",
-        "profitPct": 38.5
+        "profitPct": 46.1
       },
       {
         "month": "2026-05",
-        "profitPct": 50.9
+        "profitPct": 52.4
       },
       {
         "month": "2026-06",
-        "profitPct": 2.6
+        "profitPct": 3.5
       },
       {
         "month": "2026-07",
-        "profitPct": 17.3
+        "profitPct": 11.2
       },
       {
         "month": "2026-08",
-        "profitPct": 41.5
+        "profitPct": 62.5
       },
       {
         "month": "2026-09",
-        "profitPct": 58.1
+        "profitPct": 91.5
       },
       {
         "month": "2026-10",
-        "profitPct": 37.3
+        "profitPct": 70.2
       },
       {
         "month": "2026-11",
-        "profitPct": 61.6
+        "profitPct": 89.1
       },
       {
         "month": "2026-12",
-        "profitPct": 15.2
+        "profitPct": 18.7
       }
     ]
   }

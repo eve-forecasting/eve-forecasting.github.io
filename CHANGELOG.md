@@ -68,3 +68,10 @@
 - Case consolidado informa que as entradas foram feitas entre 6 horas e 30 minutos antes do início de cada jogo (também na home).
 - Removida a seção "Mercados em destaque" da home.
 - Criados patterns distintos em baixo contraste para cada seção da home e para cada página (bookies, cobertura, case, contato, privacidade e 404).
+
+## 2026-12-26 — Resultados do eve-soccer-handicap-cards no Case consolidado
+
+- Incorporados os resultados do modelo de handicap asiático de cartões (`eve-soccer-handicap-cards`, política principal Kelly 1/8 em degraus 1u/1,25u/1,5u, base 100u): +175,0% de lucro sobre a banca e 1.615 apostas.
+- Case consolidado atualizado: +637,5% de lucro sobre a banca, 6.614 apostas, ROI +8,95% e odd média 1,89, com o gráfico e o relatório mensal somando os três modelos.
+- Adicionado "Cartões · Handicap asiático" aos mercados em destaque na página Cobertura e uma linha de exemplo de handicap no card de probabilidades da home.
+- Texto da home atualizado com os novos números consolidados.
